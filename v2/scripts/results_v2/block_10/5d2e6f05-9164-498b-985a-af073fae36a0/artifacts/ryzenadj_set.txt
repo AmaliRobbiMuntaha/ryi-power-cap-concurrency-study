@@ -1,0 +1,4 @@
+detected compatible ryzen_smu kernel module
+Successfully set stapm_limit to 15000
+Successfully set fast_limit to 15000
+Successfully set slow_limit to 15000

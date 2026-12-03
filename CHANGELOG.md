@@ -42,4 +42,14 @@ Raw per-run artifacts (`manifest.json`, `faults.csv`, `run_summary.json`, `appli
 4. `build.sh`: unused `mkdir -p bin_svcomp` and progress messages removed; `cd "$(dirname "$0")"` added so it runs from any directory. The two `gcc` commands are unchanged.
 
 ### Provenance of the original files
+
 Modification times of the preserved originals: `pct_wrapper.c` 2026-09-11; `cpu_melter_bug.c` 2026-09-14 13:11 +0700; `build.sh` 2026-09-14 11:53; original binaries 2026-09-14 15:55:58 +0700 (08:55:58 UTC, about one minute before the first run), compiled with GCC 16.2.1 20260810 (ELF `.comment`). `run_schema_experiment.sh` (2026-10-05) and `preparation.sh` (2026-09-15) were last modified after data collection; their differences from the current files are limited to comments, console strings and the removed fallback. The harness logic is corroborated by the raw outputs (manifest fields, exit-code classification, `master_run_summary.csv` columns).
+
+## v2.0.0 (2026-12-03) - Study 2 added
+
+Added v2/ (randomized complete blocks; 822 recorded runs = 700 main + 120 probe + 2 warm-up; seed 20261113). Study 1 files are unchanged.
+- Raw output: v2/scripts/results_v2/ (master_run_summary.csv, 822 rows x 60 columns; one directory per run with checksums.sha256).
+- Analysis: v2/analysis/; output tables in v2/analysis/out_v2/.
+- Redaction: absolute local paths in ENVIRONMENT_v2_start.txt and ENVIRONMENT_v2_end.txt were replaced with repo-relative paths. No data or measurement was changed.
+- Pre-specification: ANALYSIS_PLAN_v2.md, schedule_v2.csv and schedule_v2.meta.json match the hashes in v2/scripts/PREREGISTRATION_v2.txt. analysis/analyze_v2.py differs from the version hashed at the freeze (60e2d3d2..., released 300d6e00...). Between 2026-11-12 and 2026-11-26 we changed only the module docstring and the printed contrast labels, so that they use the same terms as the manuscript (for example "ryi_all vs baseline" instead of "total RYI vs unwrapped baseline"). No model, filter, test, or adjustment changed. Running the frozen and the released scripts on master_run_summary.csv gives identical numeric output.
+- SHA256SUMS now covers both studies. Title and author list updated to match the paper.

@@ -1,1 +1,10 @@
 .temp/
+__pycache__/
+*.bak
+results_*_dry/
+results_v2_preflight*/
+*.pyc
+*.swp
+.DS_Store
+.Rhistory
+.RData

@@ -1,0 +1,6 @@
+{"schema_name":"conc15w.run_manifest","schema_version":"2.1.0","study_id":"conc15w_v2","session":"20261112T113411Z","run_id":"5f1d421d-1eb4-43d5-a27b-6e8fae892671",
+ "phase":"main","block_id":"block_40","seq":550,"replicate_index":40,"cond":"25",
+ "requested_power_limit_w":25,"freq_lock_mhz":0,"arm":"ryi_read","delay_iters":100,"gap_probe":0,
+ "yield_probability_percent":10,"schedule_seed":7447,"duration_s":10,"ld_preload_scope":"benchmark_process_only",
+ "kernel_release":"7.2.6-arch2-1","dry_run":0,"start_utc":"2026-11-12T14:29:42Z",
+ "sha256_16":{"benchmark":"7d10482648c06827","wrapper":"d3cbe4154e1910fe","schedule":"d930f22b6ae0894b"},"pre_run_temp_c":"51.40"}

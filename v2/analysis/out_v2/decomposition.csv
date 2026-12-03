@@ -1,0 +1,16 @@
+cond,contrast,RR,p,holm_p
+15,wrap0 vs baseline,"1.02 [0.69, 1.50]",0.92,1
+15,ryi_write vs wrap0,"1.20 [0.83, 1.74]",0.32,1
+15,ryi_read vs wrap0 [negative control],"0.69 [0.45, 1.05]",0.084,1
+15,ryi_all vs wrap0,"1.22 [0.85, 1.76]",0.28,1
+15,ryi_all vs baseline,"1.25 [0.86, 1.81]",0.24,1
+15,ryi_write vs baseline,"1.23 [0.85, 1.78]",0.28,1
+25,wrap0 vs baseline,"1.07 [0.72, 1.60]",0.74,1
+25,ryi_write vs wrap0,"1.19 [0.81, 1.73]",0.38,1
+25,ryi_read vs wrap0 [negative control],"0.90 [0.60, 1.35]",0.62,1
+25,ryi_all vs wrap0,"1.31 [0.91, 1.90]",0.15,1
+25,ryi_all vs baseline,"1.40 [0.96, 2.05]",0.079,1
+25,ryi_write vs baseline,"1.27 [0.86, 1.87]",0.23,1
+25,legacy_ryi vs ryi_all [rand() lock],"0.83 [0.58, 1.20]",0.32,1
+25f,ryi_all vs baseline,"1.35 [1.00, 1.84]",0.053,0.74
+25f,ryi_write vs baseline,"1.69 [1.26, 2.27]",0.00043,0.0065
