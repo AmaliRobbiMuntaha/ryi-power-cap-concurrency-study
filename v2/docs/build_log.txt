@@ -1,0 +1,277 @@
+>> built cpu_melter_bug2 and libryi2.so
+   exported: 0000000000001560 T pthread_mutex_lock
+   exported: 0000000000001530 T ryi_mark_race
+   exported: 0000000000001540 T ryi_thread_yields
+  mean within-block position per cell ranges 1.0..14.0 of 14 (expected ~7.5 for every cell; spread 13.0)
+  27 rows; phases: warmup=1, main=14, probe=12
+SCHEDULE CHECK OK
+--- raw ryzenadj -i (check that the STAPM / PPT LIMIT lines are what you expect) ---
+| STAPM LIMIT         |    12.000 | stapm-limit        |
+| PPT LIMIT FAST      |    30.000 | fast-limit         |
+| PPT LIMIT SLOW      |    25.000 | slow-limit         |
+| PPT LIMIT APU       |       nan | apu-slow-limit     |
+--- cpufreq before ---
+2100000 
+[*] self-test (2 s per arm, no telemetry)...
+    arm=baseline OK (exit 134; gap probe OK)
+    arm=legacy_ryi OK (exit 0; gap probe OK)
+    arm=ryi_all OK (exit 134; gap probe OK)
+    arm=ryi_read OK (exit 134; gap probe OK)
+    arm=ryi_write OK (exit 134; gap probe OK)
+    arm=wrap0 OK (exit 134; gap probe OK)
+[*] recording environment -> v2/scripts/results_v2_preflight/ENVIRONMENT_v2_start.txt
+[*] boost at start: 1; scaling_available_frequencies: 2100000 1700000 1400000 
+[*] limits at start (restored at the end): STAPM=12.000 FAST=30.000 SLOW=25.000
+======================================================
+[*] seq=1 phase=warmup block=0 cond=25 cap=25W freq=0 arm=baseline delay=100 probe=0 seed=5855
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (4.388s)
+    cooldown to <= 55.0 C... done (53.80 C, waited 10s)
+======================================================
+[*] seq=2 phase=main block=1 cond=25f cap=25W freq=2100 arm=ryi_write delay=100 probe=0 seed=18104
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (3.612s)
+    cooldown to <= 55.0 C... done (51.10 C, waited 0s)
+======================================================
+[*] seq=3 phase=main block=1 cond=15 cap=15W freq=0 arm=ryi_write delay=100 probe=0 seed=3596
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (3.773s)
+    cooldown to <= 55.0 C... done (54.90 C, waited 0s)
+======================================================
+[*] seq=4 phase=main block=1 cond=25f cap=25W freq=2100 arm=baseline delay=100 probe=0 seed=19667
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (3.810s)
+    cooldown to <= 55.0 C... done (51.60 C, waited 0s)
+======================================================
+[*] seq=5 phase=main block=1 cond=25 cap=25W freq=0 arm=wrap0 delay=100 probe=0 seed=9989
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.770s)
+    cooldown to <= 55.0 C... done (54.80 C, waited 6s)
+======================================================
+[*] seq=6 phase=main block=1 cond=25 cap=25W freq=0 arm=ryi_all delay=100 probe=0 seed=1019
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (3.683s)
+    cooldown to <= 55.0 C... done (55.00 C, waited 6s)
+======================================================
+[*] seq=7 phase=main block=1 cond=25 cap=25W freq=0 arm=ryi_write delay=100 probe=0 seed=9816
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (3.679s)
+    cooldown to <= 55.0 C... done (55.00 C, waited 6s)
+======================================================
+[*] seq=8 phase=main block=1 cond=15 cap=15W freq=0 arm=ryi_all delay=100 probe=0 seed=29035
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.685s)
+    cooldown to <= 55.0 C... done (54.60 C, waited 0s)
+======================================================
+[*] seq=9 phase=main block=1 cond=15 cap=15W freq=0 arm=wrap0 delay=100 probe=0 seed=16375
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (3.798s)
+    cooldown to <= 55.0 C... done (55.00 C, waited 0s)
+======================================================
+[*] seq=10 phase=main block=1 cond=25 cap=25W freq=0 arm=ryi_read delay=100 probe=0 seed=460
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.800s)
+    cooldown to <= 55.0 C... done (52.60 C, waited 8s)
+======================================================
+[*] seq=11 phase=main block=1 cond=25f cap=25W freq=2100 arm=ryi_all delay=100 probe=0 seed=21388
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (3.643s)
+    cooldown to <= 55.0 C... done (51.10 C, waited 0s)
+======================================================
+[*] seq=12 phase=main block=1 cond=25 cap=25W freq=0 arm=legacy_ryi delay=100 probe=0 seed=22267
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.768s)
+    cooldown to <= 55.0 C... done (54.90 C, waited 4s)
+======================================================
+[*] seq=13 phase=main block=1 cond=25 cap=25W freq=0 arm=baseline delay=100 probe=0 seed=24361
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.721s)
+    cooldown to <= 55.0 C... done (52.00 C, waited 8s)
+======================================================
+[*] seq=14 phase=main block=1 cond=15 cap=15W freq=0 arm=ryi_read delay=100 probe=0 seed=28232
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.642s)
+    cooldown to <= 55.0 C... done (52.00 C, waited 2s)
+======================================================
+[*] seq=15 phase=main block=1 cond=15 cap=15W freq=0 arm=baseline delay=100 probe=0 seed=22499
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.760s)
+    cooldown to <= 55.0 C... done (52.00 C, waited 2s)
+======================================================
+[*] seq=16 phase=probe block=2 cond=15 cap=15W freq=0 arm=wrap0 delay=100 probe=1 seed=29468
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (3.763s)
+    cooldown to <= 55.0 C... done (52.20 C, waited 2s)
+======================================================
+[*] seq=17 phase=probe block=2 cond=25 cap=25W freq=0 arm=wrap0 delay=100 probe=1 seed=28141
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (4.733s)
+    cooldown to <= 55.0 C... done (54.50 C, waited 6s)
+======================================================
+[*] seq=18 phase=probe block=2 cond=25 cap=25W freq=0 arm=ryi_all delay=100 probe=1 seed=28732
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (4.658s)
+    cooldown to <= 55.0 C... done (52.80 C, waited 8s)
+======================================================
+[*] seq=19 phase=probe block=2 cond=25f cap=25W freq=2100 arm=ryi_write delay=100 probe=1 seed=2347
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (4.622s)
+    cooldown to <= 55.0 C... done (51.10 C, waited 0s)
+======================================================
+[*] seq=20 phase=probe block=2 cond=15 cap=15W freq=0 arm=ryi_write delay=100 probe=1 seed=11711
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (4.737s)
+    cooldown to <= 55.0 C... done (52.40 C, waited 2s)
+======================================================
+[*] seq=21 phase=probe block=2 cond=25f cap=25W freq=2100 arm=wrap0 delay=100 probe=1 seed=15789
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (4.746s)
+    cooldown to <= 55.0 C... done (52.10 C, waited 0s)
+======================================================
+[*] seq=22 phase=probe block=2 cond=15 cap=15W freq=0 arm=ryi_all delay=100 probe=1 seed=24619
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (4.731s)
+    cooldown to <= 55.0 C... done (53.20 C, waited 2s)
+======================================================
+[*] seq=23 phase=probe block=2 cond=15 cap=15W freq=0 arm=baseline delay=100 probe=1 seed=26155
+    readback: STAPM=15.000 FAST=15.000 SLOW=15.000 (requested 15); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (4.744s)
+    cooldown to <= 55.0 C... done (53.00 C, waited 2s)
+======================================================
+[*] seq=24 phase=probe block=2 cond=25f cap=25W freq=2100 arm=ryi_all delay=100 probe=1 seed=30238
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (4.752s)
+    cooldown to <= 55.0 C... done (52.20 C, waited 0s)
+======================================================
+[*] seq=25 phase=probe block=2 cond=25 cap=25W freq=0 arm=ryi_write delay=100 probe=1 seed=12913
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (4.731s)
+    cooldown to <= 55.0 C... done (54.00 C, waited 6s)
+======================================================
+[*] seq=26 phase=probe block=2 cond=25f cap=25W freq=2100 arm=baseline delay=100 probe=1 seed=8840
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=134 class=atomicity_violation (4.666s)
+    cooldown to <= 55.0 C... done (52.20 C, waited 0s)
+======================================================
+[*] seq=27 phase=probe block=2 cond=25 cap=25W freq=0 arm=baseline delay=100 probe=1 seed=25788
+    readback: STAPM=25.000 FAST=25.000 SLOW=25.000 (requested 25); scaling_max_freq(kHz)=2100000
+    -> exit=0 class=none (4.732s)
+    cooldown to <= 55.0 C... done (55.00 C, waited 6s)
+======================================================
+[+] finished (or MAX_RUNS reached). Results: v2/scripts/results_v2_preflight
+[+] completed runs: 27 / 27
+[+] environment end snapshot written
+[+] next: python3 v2/scripts/qc_v2.py v2/scripts/results_v2_preflight/master_run_summary.csv --schedule /tmp/tmp.szhwCErfmN/sched.csv
+--- cpufreq after (must equal 'before') ---
+2100000 
+27 rows in v2/scripts/results_v2_preflight/master_run_summary.csv   dry_run=False   sessions=1
+
+NA audit (count of NA / rows where NA is expected by design):
+             column  NA  expected_by_design  UNEXPECTED
+          mean_watt   0                   0           0
+     pkgwatt_active   0                   0           0
+       bzy_mhz_mean   0                   0           0
+           n_active   0                   0           0
+     pre_run_temp_c   0                   0           0
+    post_run_temp_c   0                   0           0
+          cswitches   0                   0           0
+             cycles   0                   0           0
+         rb_stapm_w   0                   0           0
+          rb_fast_w   0                   0           0
+          rb_slow_w   0                   0           0
+    rb_stapm_post_w   0                   0           0
+     rb_fast_post_w   0                   0           0
+     rb_slow_post_w   0                   0           0
+        fmax_rb_khz   0                   0           0
+           acq_read   7                   7           0
+          acq_write   7                   7           0
+          acq_other   7                   7           0
+           yld_read   7                   7           0
+          yld_write   7                   7           0
+          yld_other   7                   7           0
+        yld_dropped   7                   7           0
+              gap_n  15                  15           0
+        gap_mean_ns  15                  15           0
+         gap_p50_ns  15                  15           0
+         gap_p90_ns  15                  15           0
+         gap_p99_ns  15                  15           0
+         gap_max_ns  15                  15           0
+     gap_yield_frac  15                  15           0
+gap_mean_noyield_ns  15                  15           0
+  gap_mean_yield_ns  21                  21           0
+             tsc_hz  15                  15           0
+
+schedule: 27 runs, completed 27, pending 0
+
+QC-flagged runs: 0 / 27
+
+cells:
+                             n  fault  lost   upd  flagged  lost_per_1000
+phase cond arm        delay                                              
+main  15   baseline   100    1    0.0     0  1485        0          0.000
+           ryi_all    100    1    0.0     0  1452        0          0.000
+           ryi_read   100    1    0.0     0  1432        0          0.000
+           ryi_write  100    1    1.0     1  1496        0          0.668
+           wrap0      100    1    1.0     1  1498        0          0.668
+      25   baseline   100    1    0.0     0  1846        0          0.000
+           legacy_ryi 100    1    0.0     0  1877        0          0.000
+           ryi_all    100    1    1.0     1  1824        0          0.548
+           ryi_read   100    1    0.0     0  1894        0          0.000
+           ryi_write  100    1    1.0     1  1825        0          0.548
+           wrap0      100    1    0.0     0  1879        0          0.000
+      25f  baseline   100    1    1.0     1  1271        0          0.787
+           ryi_all    100    1    1.0     2  1207        0          1.657
+           ryi_write  100    1    1.0     1  1196        0          0.836
+probe 15   baseline   100    1    0.0     0  1852        0          0.000
+           ryi_all    100    1    1.0     1  1858        0          0.538
+           ryi_write  100    1    0.0     0  1852        0          0.000
+           wrap0      100    1    0.0     0  1401        0          0.000
+      25   baseline   100    1    0.0     0  2333        0          0.000
+           ryi_all    100    1    1.0     1  2292        0          0.436
+           ryi_write  100    1    0.0     0  2347        0          0.000
+           wrap0      100    1    1.0     1  2356        0          0.424
+      25f  baseline   100    1    1.0     1  1527        0          0.655
+           ryi_all    100    1    1.0     3  1558        0          1.926
+           ryi_write  100    1    1.0     4  1510        0          2.649
+           wrap0      100    1    1.0     2  1558        0          1.284
+rb_stapm_w: max |readback - request| = 0.000 W; mismatches 0
+rb_fast_w: max |readback - request| = 0.000 W; mismatches 0
+rb_slow_w: max |readback - request| = 0.000 W; mismatches 0
+
+mean busy frequency (MHz) by cond [validates the frequency lock and the 15 W vs 25 W regimes]:
+        mean   std     min     max  count
+cond                                     
+15    2479.3   8.9  2466.0  2494.8      9
+25    3122.9  20.1  3106.0  3160.9     10
+25f   2092.7   0.5  2092.2  2093.3      7
+
+power / temperature by cond:
+      mean_watt  pkgwatt_active  pre_run_temp_c  post_run_temp_c
+cond                                                            
+15         5.84            6.64           49.39            55.46
+25         9.63           11.05           50.15            64.29
+25f        4.55            5.14           50.13            51.86
+  note: 1 runs started above the 55 C gate (cooldown timeout)
+
+yield rate per acquisition site, by arm (expect: wrap0=0; ryi_read -> read ~0.10, write 0; ryi_write -> write ~0.10, read 0; ryi_all/legacy ~0.10 both):
+            rate_read  rate_write  rate_all
+arm                                        
+legacy_ryi     0.1050      0.0970    0.1010
+ryi_all        0.0950      0.1037    0.0993
+ryi_read       0.1001      0.0000    0.0499
+ryi_write      0.0000      0.0971    0.0484
+wrap0          0.0000      0.0000    0.0000
+  yield-rate check: OK
+
+duration_s: {'min': 3.61, 'mean': 4.15, 'max': 4.75}
+exit codes: {134: 14, 0: 13} | fault classes: {'atomicity_violation': 14, 'none': 13}
+
+QC: no problems found
+--- LD_PRELOAD scope check (wrapper must be mapped into the benchmark process only) ---
+    timeout (pid 7213): libryi2 mapped = 0
+n/a
+    perf (pid 7215): libryi2 mapped = 0
+n/a
+    sleep (pid 7216): libryi2 mapped = 5
+    SCOPE CHECK FAILED
+PREFLIGHT FAILED: see problems above

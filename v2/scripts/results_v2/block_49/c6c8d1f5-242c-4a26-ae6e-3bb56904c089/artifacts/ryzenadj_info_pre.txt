@@ -1,0 +1,33 @@
+detected compatible ryzen_smu kernel module
+CPU Family: Picasso
+SMU BIOS Interface Version: 19
+Version: v0.19.0 
+PM Table Version: 1e0004
+|        Name         |   Value   |     Parameter      |
+|---------------------|-----------|--------------------|
+| STAPM LIMIT         |    15.000 | stapm-limit        |
+| STAPM VALUE         |    10.057 |                    |
+| PPT LIMIT FAST      |    15.000 | fast-limit         |
+| PPT VALUE FAST      |     2.229 |                    |
+| PPT LIMIT SLOW      |    15.000 | slow-limit         |
+| PPT VALUE SLOW      |     8.468 |                    |
+| StapmTimeConst      |   200.000 | stapm-time         |
+| SlowPPTTimeConst    |     5.000 | slow-time          |
+| PPT LIMIT APU       |       nan | apu-slow-limit     |
+| PPT VALUE APU       |       nan |                    |
+| TDC LIMIT VDD       |    35.000 | vrm-current        |
+| TDC VALUE VDD       |     2.578 |                    |
+| TDC LIMIT SOC       |    10.000 | vrmsoc-current     |
+| TDC VALUE SOC       |     1.155 |                    |
+| EDC LIMIT VDD       |    45.000 | vrmmax-current     |
+| EDC VALUE VDD       |    44.634 |                    |
+| EDC LIMIT SOC       |    13.000 | vrmsocmax-current  |
+| EDC VALUE SOC       |     2.995 |                    |
+| THM LIMIT CORE      |   100.000 | tctl-temp          |
+| THM VALUE CORE      |    49.247 |                    |
+| STT LIMIT APU       |       nan | apu-skin-temp      |
+| STT VALUE APU       |       nan |                    |
+| STT LIMIT dGPU      |       nan | dgpu-skin-temp     |
+| STT VALUE dGPU      |       nan |                    |
+| CCLK Boost SETPOINT |    50.000 | power-saving /     |
+| CCLK BUSY VALUE     |     1.325 | max-performance    |

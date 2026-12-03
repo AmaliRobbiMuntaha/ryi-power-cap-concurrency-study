@@ -1,0 +1,248 @@
+# environment snapshot (ENVIRONMENT_v2_end.txt), 2026-11-12T15:57:57Z UTC / 2026-11-12T22:57:57+0700 local; DRY_RUN=0
+
+## Host / kernel
+Linux archlinux 7.2.6-arch2-1 #1 SMP PREEMPT_DYNAMIC Mon, 14 Sep 2026 22:41:30 +0000 x86_64 GNU/Linux
+PRETTY_NAME="Arch Linux"
+BUILD_ID=rolling
+cmdline: BOOT_IMAGE=/boot/vmlinuz-linux root=UUID=89b3c1c0-c6e3-4d2a-8bdf-3e8383e4493b rw loglevel=3 quiet
+hostname: archlinux
+uptime: up 4 hours, 24 minutes
+
+## CPU / firmware
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx
+Model:                                   24
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                1
+CPU max MHz:                             3700.0000
+CPU min MHz:                             1400.0000
+microcode	: 0x8108109
+bios_vendor: American Megatrends Inc.
+bios_version: AP525_ENE_V0.14.15_M00P1T0G0
+bios_date: 03/15/2022
+product_name: SlimBook 14 R5
+
+## cpufreq (per-CPU values are listed; they must agree)
+scaling_driver: acpi-cpufreq 
+scaling_governor: performance 
+scaling_min_freq: 1400000 
+scaling_max_freq: 2100000 
+cpuinfo_min_freq: 1400000 
+cpuinfo_max_freq: 3700000 
+boost: 1
+amd_pstate status: 
+perf_event_paranoid: 2
+ASLR (randomize_va_space): 2
+SMT: on
+clocksource: tsc
+tsc flags: constant_tsc nonstop_tsc 
+THP: [always] madvise never
+
+## Power supply
+/sys/class/power_supply/ACAD/type: Mains
+/sys/class/power_supply/BAT0/type: Battery
+/sys/class/power_supply/BAT0/status: Full
+/sys/class/power_supply/ACAD/online: 1
+
+## Toolchain / tools
+gcc (GCC) 16.2.1 20260810
+ldd (GNU libc) 2.44
+GNU bash, version 5.3.20(1)-release (x86_64-pc-linux-gnu)
+Python 3.14.7
+numpy 2.5.3 scipy 1.18.1 pandas 2.3.3
+perf: /usr/bin/perf
+turbostat: /usr/bin/turbostat
+ryzenadj: /usr/bin/ryzenadj
+sensors: /usr/bin/sensors
+cpupower: /usr/bin/cpupower
+timeout: /usr/bin/timeout
+env: /usr/bin/env
+bc: /usr/bin/bc
+killall: /usr/bin/killall
+turbostat version 2026.04.21 - Len Brown <lenb@kernel.org>
+perf version 7.2.7-1
+Usage: ryzenadj [options]
+
+## pacman package versions
+linux 7.2.6.arch2-1
+linux-headers 7.2.6.arch2-1
+gcc 16.2.1+r23+gd564253eb6c8-1
+gcc-libs 16.2.1+r23+gd564253eb6c8-1
+glibc 2.44+r24+g16be1518495f-1
+perf 7.2.7-1
+turbostat 7.2.7-1
+cpupower 7.2.7-1
+lm_sensors 1:3.6.2-1
+ryzenadj-git 0.19.0.r1.g5775fc3-1
+ryzenadj-git 0.19.0.r1.g5775fc3-1
+python 3.14.7-1
+python-numpy 2.5.3-1
+python-scipy 1.18.1-1
+python-pandas 2.3.3-7
+bc 1.08.2-1
+util-linux 2.42.3-1
+coreutils 9.11-2
+psmisc 23.7-2
+last full upgrades:
+[2026-09-22T23:19:32+0700] [PACMAN] starting full system upgrade
+[2026-09-23T00:33:26+0700] [PACMAN] starting full system upgrade
+[2026-09-23T00:38:38+0700] [PACMAN] starting full system upgrade
+last 5 package transactions:
+[2026-11-08T11:30:57+0700] [ALPM] installed node-gyp (13.0.2-1)
+[2026-11-08T11:30:57+0700] [ALPM] installed npm (12.0.2-1)
+[2026-11-09T00:05:22+0700] [ALPM] installed webcamoid (9.4.0-2)
+[2026-11-09T00:05:23+0700] [ALPM] installed webcamoid-debug (9.4.0-2)
+[2026-11-09T00:32:23+0700] [ALPM] installed photocollage (1.5.0-1)
+
+## Python / venv
+python: /usr/bin/python3
+VIRTUAL_ENV=<none>
+adblockparser==0.7
+ajsonrpc==1.2.0
+anyio==4.15.1
+apparmor==4.1.7
+appdirs==1.4.4
+attrs==26.1.0
+autocommand==2.2.2
+beautifulsoup4==4.15.0
+bitarray==3.8.1
+bitstring==4.4.0
+bottle==0.13.4
+build==1.6.0
+CacheControl==0.14.4
+cbor2==6.1.4
+certifi==2026.7.22
+cffi==2.1.1
+chardet==6.0.0.post1
+charset-normalizer==3.5.1
+cheroot==11.1.2
+CherryPy==18.10.0
+cherrypy-cors==1.7.0
+click==8.3.3
+colorama==0.4.6
+ConfigArgParse==1.7.7
+contourpy==1.4.0
+cryptography==50.0.1
+cssselect==1.5.0
+cupshelpers==1.0
+cycler==0.12.1
+dbus-python==1.4.0
+defusedxml==0.7.1
+dnspython==2.8.0
+docopt==0.6.2
+ecdsa==0.19.2
+esptool==5.3.1
+et_xmlfile==2.0.0
+ExifRead==3.5.1
+filelock==3.31.2
+fonttools==4.65.0
+gbinder-python==1.3.1
+glad2==2.0.8
+h11==0.16.0
+httpagentparser==1.9.9
+i3ipc==2.2.1
+idna==3.20
+ifaddr==0.2.0
+importlib_metadata==9.0.1
+iniconfig==2.3.0
+installer==1.0.1
+intelhex==2.3.0
+
+## Services (should be stopped by preparation.sh)
+NetworkManager: inactive
+wpa_supplicant: inactive
+sshd: inactive
+bluetooth: inactive
+cups: inactive
+cronie: inactive
+systemd-timesyncd: inactive
+power-profiles-daemon: inactive
+udisks2: inactive
+ananicy-cpp: inactive
+
+running units:
+dbus-broker.service
+getty@tty1.service
+polkit.service
+systemd-journald.service
+systemd-logind.service
+systemd-udevd.service
+systemd-userdbd.service
+user@1000.service
+
+## Top CPU consumers right now
+    PID %CPU COMMAND
+  95152  1.4 record_env.sh
+  78925  0.2 kworker/6:2-mm_percpu_wq
+    765  0.1 run_experiment_
+  71600  0.1 kworker/2:1-mm_percpu_wq
+  76647  0.1 kworker/0:1-events
+     81  0.0 irq/9-acpi
+  19916  0.0 kworker/1:2-events
+
+## Load / thermal at snapshot
+4.18 4.28 4.22 1/187 95281
+Tctl:         +64.0°C  
+
+## ryzenadj -i
+detected compatible ryzen_smu kernel module
+CPU Family: Picasso
+SMU BIOS Interface Version: 19
+Version: v0.19.0 
+PM Table Version: 1e0004
+|        Name         |   Value   |     Parameter      |
+|---------------------|-----------|--------------------|
+| STAPM LIMIT         |    12.000 | stapm-limit        |
+| STAPM VALUE         |     9.963 |                    |
+| PPT LIMIT FAST      |    30.000 | fast-limit         |
+| PPT VALUE FAST      |     6.311 |                    |
+| PPT LIMIT SLOW      |    25.000 | slow-limit         |
+| PPT VALUE SLOW      |     5.762 |                    |
+| StapmTimeConst      |   200.000 | stapm-time         |
+| SlowPPTTimeConst    |     5.000 | slow-time          |
+| PPT LIMIT APU       |       nan | apu-slow-limit     |
+| PPT VALUE APU       |       nan |                    |
+| TDC LIMIT VDD       |    35.000 | vrm-current        |
+| TDC VALUE VDD       |     5.314 |                    |
+| TDC LIMIT SOC       |    10.000 | vrmsoc-current     |
+| TDC VALUE SOC       |     1.583 |                    |
+| EDC LIMIT VDD       |    45.000 | vrmmax-current     |
+| EDC VALUE VDD       |    27.729 |                    |
+| EDC LIMIT SOC       |    13.000 | vrmsocmax-current  |
+| EDC VALUE SOC       |     2.956 |                    |
+| THM LIMIT CORE      |   100.000 | tctl-temp          |
+| THM VALUE CORE      |    50.773 |                    |
+| STT LIMIT APU       |       nan | apu-skin-temp      |
+| STT VALUE APU       |       nan |                    |
+| STT LIMIT dGPU      |       nan | dgpu-skin-temp     |
+| STT VALUE dGPU      |       nan |                    |
+| CCLK Boost SETPOINT |    50.000 | power-saving /     |
+| CCLK BUSY VALUE     |    14.328 | max-performance    |
+
+## Git state of the experiment code
+(not a git repository)
+
+## File checksums (SHA-256)
+77ded41317e99242b7a425313c5e9d22fc626ec26e5eda236a252a0f47f45780  cpu_melter_bug2.c
+b4fb89ba48da57f61982c8ca0992f9dbd5d4ac0f989072e6f96582029c2ef1d9  ryi_wrapper2.c
+7344b97b58e571c4e20e2edf7f7e6c93c58587f6b69c2a50838b5cdbfc306e70  build_v2.sh
+16540ef3e350a54207ddb68a345d78e07a3bc07229b6da689e512a47b49a819f  make_schedule.py
+94e73220d0ea96c98746a682c0c4d08859b2ad35aaa08dec38d750004d6e55a4  gap_summary.py
+e64265a1d10f04beb9b0cbd9f9af1b1a1f37c1eb0f58a74e73342e1bfbf7cfcd  run_experiment_v2.sh
+b04bd3ce78f9dd6fe7f4d3f87fc6d6216420139569d6fd516054c19ed9d616a8  record_env.sh
+3c1140d45204da2b7cc5faa26c3676c9ade933b6e9c7e1a43123879d1efcb7cc  preflight_v2.sh
+5e1dafd2d4c512e89fc0b4fc59c588939a70872b7c7347d87c9a5cae22c779df  qc_v2.py
+156de57f52dcbb35cba6768bcc1f288c84e72a355d32c127e6c8d04feeade77a  freeze_plan.sh
+033080c5d0d884feee20858d0cbab086dbd09dbe24a199948c7381194ed679a2  preparation.sh
+00e3d36cca13819dc9c18ccd123da688d903e2f85c64a3d6e83aff7584dabaec  restore.sh
+d3cbe4154e1910feb1ebd186d3442ae91ed42d58e9dc46631cf2bbde9199d01a  libryi2.so
+7d10482648c06827593037da3c909e8c951bc17b2f3fb8f956bb974d819c1659  cpu_melter_bug2
+d930f22b6ae0894bf9f0e55e3ad30529e51c94ba40e35c7660fe71a58a4490ab  v2/scripts/schedule_v2.csv
+60e2d3d263618add45a4d480d5bce57919a5cc0658a9fb6dfd0951cb4622040b  ../analysis/analyze_v2.py
+9695cf32e0d371f105cc7b1d8fc8c7c16aba70626379a0e90863c107c35e4a43  ../analysis/analyze_gap_v2.py
+8d02d9efbb0cd557eab7dcc78c78c47739afc3d502125eb271a2830deb0ff304  ../ANALYSIS_PLAN_v2.md
+
+## Experiment settings
+DURATION=10 PROB=10 SCHEDULE=v2/scripts/schedule_v2.csv OUT=v2/scripts/results_v2

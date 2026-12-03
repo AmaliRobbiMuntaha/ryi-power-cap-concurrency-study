@@ -1,0 +1,16 @@
+a,b,a_faults,b_faults,RD_pp,fisher_p,contrast,holm_p
+15|wrap0,15|baseline,36/50,33/50,"+6 [-12, 23]",0.67,wrap0 vs baseline,1
+15|ryi_write,15|wrap0,37/50,36/50,"+2 [-15, 19]",1,ryi_write vs wrap0,1
+15|ryi_read,15|wrap0,21/50,36/50,"-30 [-46, -11]",0.0044,ryi_read vs wrap0 [negative control],0.066
+15|ryi_all,15|wrap0,37/50,36/50,"+2 [-15, 19]",1,ryi_all vs wrap0,1
+15|ryi_all,15|baseline,37/50,33/50,"+8 [-10, 25]",0.51,ryi_all vs baseline,1
+15|ryi_write,15|baseline,37/50,33/50,"+8 [-10, 25]",0.51,ryi_write vs baseline,1
+25|wrap0,25|baseline,37/50,33/50,"+8 [-10, 25]",0.51,wrap0 vs baseline,1
+25|ryi_write,25|wrap0,34/50,37/50,"-6 [-23, 12]",0.66,ryi_write vs wrap0,1
+25|ryi_read,25|wrap0,31/50,37/50,"-12 [-29, 6]",0.28,ryi_read vs wrap0 [negative control],1
+25|ryi_all,25|wrap0,37/50,37/50,"+0 [-17, 17]",1,ryi_all vs wrap0,1
+25|ryi_all,25|baseline,37/50,33/50,"+8 [-10, 25]",0.51,ryi_all vs baseline,1
+25|ryi_write,25|baseline,34/50,33/50,"+2 [-16, 20]",1,ryi_write vs baseline,1
+25|legacy_ryi,25|ryi_all,36/50,37/50,"-2 [-19, 15]",1,legacy_ryi vs ryi_all [rand() lock],1
+25f|ryi_all,25f|baseline,46/50,38/50,"+16 [1, 30]",0.054,ryi_all vs baseline,0.75
+25f|ryi_write,25f|baseline,44/50,38/50,"+12 [-3, 27]",0.19,ryi_write vs baseline,1

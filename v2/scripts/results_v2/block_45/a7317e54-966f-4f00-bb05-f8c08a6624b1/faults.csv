@@ -1,0 +1,2 @@
+run_id,fault_class,status,detector
+a7317e54-966f-4f00-bb05-f8c08a6624b1,atomicity_violation,confirmed,exit_monitor

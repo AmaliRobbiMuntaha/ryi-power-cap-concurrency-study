@@ -1,0 +1,23 @@
+{
+ "preset": "full",
+ "caps": "15,25",
+ "arms": "baseline,wrap0,ryi_read,ryi_write,ryi_all",
+ "legacy_caps": "25",
+ "lock_cap": 25,
+ "lock_mhz": 2100,
+ "lock_arms": "baseline,ryi_write,ryi_all",
+ "delay_sweep": "100",
+ "delay_arms": "baseline,ryi_all",
+ "reps": 50,
+ "probe_arms": "baseline,wrap0,ryi_write,ryi_all",
+ "probe_reps": 10,
+ "warmup": 2,
+ "seed": 20261113,
+ "sec": 22.0,
+ "out": "schedule_v2.csv",
+ "check": null,
+ "n_runs": 822,
+ "main_cells": 14,
+ "probe_cells": 12,
+ "sha256": "d930f22b6ae0894bf9f0e55e3ad30529e51c94ba40e35c7660fe71a58a4490ab"
+}
