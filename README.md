@@ -173,7 +173,7 @@ under the MIT License (see `LICENSE`). Data is released under CC BY 4.0 (see
 ## Citation
 
 Paper DOI: to be assigned.
-Repository archive (code and data): https://doi.org/10.5281/zenodo.23234432
+Repository archive (code and data): https://doi.org/10.5281/zenodo.23234431
 
 ```bibtex
 @inproceedings{amali2026scheduling,
